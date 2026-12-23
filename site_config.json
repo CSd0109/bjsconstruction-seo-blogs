@@ -1,0 +1,14 @@
+{
+  "repo": "bjsconstruction-seo-blogs",
+  "cron": "17 2 * * *",
+  "brand": "BJS Construction",
+  "subtitle": "Nepal EBPS Naksa Pass, House Designs & Construction Services",
+  "site_url": "https://www.bjsconstruction.com.np/",
+  "sitemap_url": "https://www.bjsconstruction.com.np/sitemap.xml",
+  "url_filter": "",
+  "niche_type": "construction",
+  "location": "Kathmandu & Ghorahi, Nepal",
+  "delivery_note": "Full engineering design, EBPS online Naksa Pass & turnkey construction services across Kathmandu Valley, Pokhara, Ghorahi & major Nepali municipalities.",
+  "disclaimer": "All building permit approvals follow local municipality bylaws and Nepal National Building Code (NBC) guidelines.",
+  "count_per_day": 5
+}

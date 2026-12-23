@@ -1,35 +1,30 @@
-# BJS Construction — Nepal EBPS Online Naksa Pass & House Construction Guides
+# BJS Construction — Nepal EBPS Naksa Pass, House Designs & Construction Services
 
 Official Website: **[https://www.bjsconstruction.com.np/](https://www.bjsconstruction.com.np/)**
 
-This open documentation repository hosts structured, Nepal-focused guides, comparison tables, FAQs, and JSON-LD schema resources built from real search insights for **BJS Construction**.
+Automated daily SEO content & product guide repository for **BJS Construction** — publishing **5 real product guides + 1 pillar SEO blog every day at 8:00 AM Nepal Time**.
 
 ---
 
-## Published SEO Guides (`blogs/`)
+## Latest Product SEO Guides (5 live — [View Full Index](./PRODUCTS_INDEX.md))
 
-| Guide Title | Primary Topic | Read Guide |
-|---|---|---|
-| **EBPS Online Naksa Pass Guide in Nepal (2026): Ghorahi, Kathmandu, Pokhara & Valley** | `ebps ghorahi` | [Read Markdown](./blogs/ebps-online-naksa-pass-guide-ghorahi-kathmandu-pokhara.md) |
-| **House Construction Cost in Nepal (2026): Per Sq. Ft. Budget & Turnkey Checklist** | `house construction cost in nepal` | [Read Markdown](./blogs/house-construction-cost-and-naksa-pass-checklist-nepal.md) |
-
----
-
-## Upcoming Content Roadmap
-
-See [`BLOG_ROADMAP.md`](./BLOG_ROADMAP.md) and [`blog_queue.json`](./blog_queue.json) for the full prioritized content plan.
-
-| # | Target Topic | Official Resource Page |
-|---:|---|---|
-| 1 | `ebps ghorahi` | [https://www.bjsconstruction.com.np/house-construction-ghorahi/](https://www.bjsconstruction.com.np/house-construction-ghorahi/) |
-| 2 | `ebps kathmandu` | [https://www.bjsconstruction.com.np/naksa-pass/ebps-online-registration-nepal/](https://www.bjsconstruction.com.np/naksa-pass/ebps-online-registration-nepal/) |
-| 3 | `ebps kageshwori` | [https://www.bjsconstruction.com.np/naksa-pass/kageshwori-manohara/](https://www.bjsconstruction.com.np/naksa-pass/kageshwori-manohara/) |
-| 4 | `ebps pokhara` | [https://www.bjsconstruction.com.np/naksa-pass/pokhara/](https://www.bjsconstruction.com.np/naksa-pass/pokhara/) |
-| 5 | `suryabinayak ebps` | [https://www.bjsconstruction.com.np/naksa-pass/suryabinayak/](https://www.bjsconstruction.com.np/naksa-pass/suryabinayak/) |
-| 6 | `tokha ebps` | [https://www.bjsconstruction.com.np/naksa-pass/tokha/](https://www.bjsconstruction.com.np/naksa-pass/tokha/) |
-| 7 | `4 room house | sy panel nepal price` | [https://www.bjsconstruction.com.np/blog/sy-panel-house-price-list/](https://www.bjsconstruction.com.np/blog/sy-panel-house-price-list/) |
-| 8 | `1.5 floor house design in nepal` | [https://www.bjsconstruction.com.np/house-design/1-5-storey-house-design-nepal/](https://www.bjsconstruction.com.np/house-design/1-5-storey-house-design-nepal/) |
+| Date | Product | Price in Nepal | Guide | Official Page |
+|---|---|---|---|---|
+| 2026-12-23 | **आना ↔ वर्ग फिट कन्भर्टर** | Check live price on website | [Read Guide](./products/area-converter.md) | [Order / View ↗](https://www.bjsconstruction.com.np/area-converter/) |
+| 2026-12-23 | **Realistic Civil + Finishing Cost Breakdown for a 3 Aana Plot in Nepal** | Check live price on website | [Read Guide](./products/cost-to-build-house-on-3-aana-land-in-nepal.md) | [Order / View ↗](https://www.bjsconstruction.com.np/blog/cost-to-build-house-on-3-aana-land-in-nepal/) |
+| 2026-12-23 | **Complete BOQ Budget to Build a 2,200 Sq. Ft. Home on 4 Aana Land in Nepal** | Check live price on website | [Read Guide](./products/cost-to-build-2-5-storey-house-on-4-aana-kathmandu.md) | [Order / View ↗](https://www.bjsconstruction.com.np/blog/cost-to-build-2-5-storey-house-on-4-aana-kathmandu/) |
+| 2026-12-23 | **Basement Excavation, Double-Basement Waterproofing, Lift Core & Glazing Costs** | Check live price on website | [Read Guide](./products/commercial-complex-construction-cost-per-sqft-nepal.md) | [Order / View ↗](https://www.bjsconstruction.com.np/blog/commercial-complex-construction-cost-per-sqft-nepal/) |
+| 2026-12-23 | **1st Class Chiya Brick vs Autoclaved Aerated Concrete (AAC) Blocks in Nepal** | Check live price on website | [Read Guide](./products/brick-vs-aac-block-price-nepal-2026.md) | [Order / View ↗](https://www.bjsconstruction.com.np/blog/brick-vs-aac-block-price-nepal-2026/) |
 
 ---
 
-Visit **[BJS Construction](https://www.bjsconstruction.com.np/)** for official product details, updated services, and direct inquiries.
+## Pillar Buying Guides & Blogs (2 live in `blogs/`)
+
+| Date | Guide Title | Primary Keyword | Read |
+|---|---|---|---|
+| 2026-12-22 | **House Construction Cost in Nepal (2026): Per Sq. Ft. Budget & Turnkey Checklist** | `house construction cost in nepal` | [Read Guide](./blogs/house-construction-cost-and-naksa-pass-checklist-nepal.md) |
+|  | **EBPS Online Naksa Pass Guide in Nepal (2026): Ghorahi, Kathmandu, Pokhara & Valley** | `ebps ghorahi` | [Read Guide](./blogs/ebps-online-naksa-pass-guide-ghorahi-kathmandu-pokhara.md) |
+
+---
+
+Visit **[BJS Construction](https://www.bjsconstruction.com.np/)** for live inventory, verified Nepal pricing, and direct inquiries.

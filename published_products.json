@@ -1,0 +1,41 @@
+{
+  "published_urls": [
+    "https://www.bjsconstruction.com.np/area-converter/",
+    "https://www.bjsconstruction.com.np/blog/brick-vs-aac-block-price-nepal-2026/",
+    "https://www.bjsconstruction.com.np/blog/commercial-complex-construction-cost-per-sqft-nepal/",
+    "https://www.bjsconstruction.com.np/blog/cost-to-build-2-5-storey-house-on-4-aana-kathmandu/",
+    "https://www.bjsconstruction.com.np/blog/cost-to-build-house-on-3-aana-land-in-nepal/"
+  ],
+  "history": [
+    {
+      "date": "2026-12-23",
+      "name": "आना ↔ वर्ग फिट कन्भर्टर",
+      "file": "products/area-converter.md",
+      "url": "https://www.bjsconstruction.com.np/area-converter/"
+    },
+    {
+      "date": "2026-12-23",
+      "name": "1st Class Chiya Brick vs Autoclaved Aerated Concrete (AAC) Blocks in Nepal",
+      "file": "products/brick-vs-aac-block-price-nepal-2026.md",
+      "url": "https://www.bjsconstruction.com.np/blog/brick-vs-aac-block-price-nepal-2026/"
+    },
+    {
+      "date": "2026-12-23",
+      "name": "Basement Excavation, Double-Basement Waterproofing, Lift Core & Glazing Costs",
+      "file": "products/commercial-complex-construction-cost-per-sqft-nepal.md",
+      "url": "https://www.bjsconstruction.com.np/blog/commercial-complex-construction-cost-per-sqft-nepal/"
+    },
+    {
+      "date": "2026-12-23",
+      "name": "Complete BOQ Budget to Build a 2,200 Sq. Ft. Home on 4 Aana Land in Nepal",
+      "file": "products/cost-to-build-2-5-storey-house-on-4-aana-kathmandu.md",
+      "url": "https://www.bjsconstruction.com.np/blog/cost-to-build-2-5-storey-house-on-4-aana-kathmandu/"
+    },
+    {
+      "date": "2026-12-23",
+      "name": "Realistic Civil + Finishing Cost Breakdown for a 3 Aana Plot in Nepal",
+      "file": "products/cost-to-build-house-on-3-aana-land-in-nepal.md",
+      "url": "https://www.bjsconstruction.com.np/blog/cost-to-build-house-on-3-aana-land-in-nepal/"
+    }
+  ]
+}
