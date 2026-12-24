@@ -6,10 +6,15 @@ Automated daily SEO content & product guide repository for **BJS Construction** 
 
 ---
 
-## Latest Product SEO Guides (10 live — [View Full Index](./PRODUCTS_INDEX.md))
+## Latest Product SEO Guides (15 live — [View Full Index](./PRODUCTS_INDEX.md))
 
 | Date | Product | Price in Nepal | Guide | Official Page |
 |---|---|---|---|---|
+| 2026-12-24 | **नक्सा पास को लागत नेपालमा** | Check live price on website | [Read Guide](./products/naksa-pass-cost-nepal.md) | [Order / View ↗](https://www.bjsconstruction.com.np/blog/naksa-pass-cost-nepal/) |
+| 2026-12-24 | **Why 78% of Busy Kathmandu Homeowners Now Prefer Fixed-BOQ Turnkey Contracts** | Check live price on website | [Read Guide](./products/labour-contract-vs-turnkey-material-contract-nepal.md) | [Order / View ↗](https://www.bjsconstruction.com.np/blog/labour-contract-vs-turnkey-material-contract-nepal/) |
+| 2026-12-24 | **Power of Attorney (Warisnama), Milestone Escrow Payments & Weekly Video Audits** | Check live price on website | [Read Guide](./products/nrn-guide-building-house-in-kathmandu-from-abroad.md) | [Order / View ↗](https://www.bjsconstruction.com.np/blog/nrn-guide-building-house-in-kathmandu-from-abroad/) |
+| 2026-12-24 | **Marine Ply, HDHMR, Acrylic & Quartz Countertop Modular Kitchen Cost Nepal** | Check live price on website | [Read Guide](./products/modular-kitchen-cost-in-nepal-2026.md) | [Order / View ↗](https://www.bjsconstruction.com.np/blog/modular-kitchen-cost-in-nepal-2026/) |
+| 2026-12-24 | **Can You Build on 2 or 2.5 Aana? Municipal Frontage & Ground Coverage Rules** | Check live price on website | [Read Guide](./products/minimum-land-area-to-build-house-in-kathmandu.md) | [Order / View ↗](https://www.bjsconstruction.com.np/blog/minimum-land-area-to-build-house-in-kathmandu/) |
 | 2026-12-23 | **घर निर्माण को लागत नेपालमा** | Check live price on website | [Read Guide](./products/house-construction-cost-nepal.md) | [Order / View ↗](https://www.bjsconstruction.com.np/blog/house-construction-cost-nepal/) |
 | 2026-12-23 | **आना ↔ वर्ग फिट कन्भर्टर** | Check live price on website | [Read Guide](./products/area-converter.md) | [Order / View ↗](https://www.bjsconstruction.com.np/area-converter/) |
 | 2026-12-23 | **Realistic Civil + Finishing Cost Breakdown for a 3 Aana Plot in Nepal** | Check live price on website | [Read Guide](./products/cost-to-build-house-on-3-aana-land-in-nepal.md) | [Order / View ↗](https://www.bjsconstruction.com.np/blog/cost-to-build-house-on-3-aana-land-in-nepal/) |
@@ -23,10 +28,11 @@ Automated daily SEO content & product guide repository for **BJS Construction** 
 
 ---
 
-## Pillar Buying Guides & Blogs (3 live in `blogs/`)
+## Pillar Buying Guides & Blogs (4 live in `blogs/`)
 
 | Date | Guide Title | Primary Keyword | Read |
 |---|---|---|---|
+| 2026-12-24 | **Ebps Kageshwori: Complete Online Naksa Pass Process, Documents & Fees (2026)** | `ebps kageshwori` | [Read Guide](./blogs/ebps-kageshwori.md) |
 | 2026-12-23 | **Ebps Kathmandu: Complete Online Naksa Pass Process, Documents & Fees (2026)** | `ebps kathmandu` | [Read Guide](./blogs/ebps-kathmandu.md) |
 | 2026-12-22 | **House Construction Cost in Nepal (2026): Per Sq. Ft. Budget & Turnkey Checklist** | `house construction cost in nepal` | [Read Guide](./blogs/house-construction-cost-and-naksa-pass-checklist-nepal.md) |
 |  | **EBPS Online Naksa Pass Guide in Nepal (2026): Ghorahi, Kathmandu, Pokhara & Valley** | `ebps ghorahi` | [Read Guide](./blogs/ebps-online-naksa-pass-guide-ghorahi-kathmandu-pokhara.md) |
