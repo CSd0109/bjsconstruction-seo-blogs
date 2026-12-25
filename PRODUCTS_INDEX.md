@@ -1,9 +1,14 @@
-# BJS Construction — Complete SEO Product Guides Index (15 Products)
+# BJS Construction — Complete SEO Product Guides Index (20 Products)
 
 Official Store: **[https://www.bjsconstruction.com.np/](https://www.bjsconstruction.com.np/)** · Auto-updated daily (+5 fresh products/day at 8:00 AM Nepal Time).
 
 | Date | Product Name | Price in Nepal | SEO Guide | Official Link |
 |---|---|---|---|---|
+| 2026-12-25 | **प्रिफ्याब घर को लागत नेपालमा** | Check live price on website | [Read Guide](./products/prefab-house-cost-nepal.md) | [View Product ↗](https://www.bjsconstruction.com.np/blog/prefab-house-cost-nepal/) |
+| 2026-12-25 | **Updated 2026 OPC & PPC Cement Price List in Nepal for House Construction** | Check live price on website | [Read Guide](./products/opc-ppc-cement-price-in-nepal-2026.md) | [View Product ↗](https://www.bjsconstruction.com.np/blog/opc-ppc-cement-price-in-nepal-2026/) |
+| 2026-12-25 | **NBC 105:2020 Structural Rules: 12x12 vs 14x14 Inch RCC Column & Rebar Guide** | Check live price on website | [Read Guide](./products/pillar-column-size-for-residential-house-nepal.md) | [View Product ↗](https://www.bjsconstruction.com.np/blog/pillar-column-size-for-residential-house-nepal/) |
+| 2026-12-25 | **Municipality Permit Rules for Permanent Steel/Prefab Homes & Rooftop Rooms** | Check live price on website | [Read Guide](./products/prefab-house-permission-naksa-pass-rules-nepal.md) | [View Product ↗](https://www.bjsconstruction.com.np/blog/prefab-house-permission-naksa-pass-rules-nepal/) |
+| 2026-12-25 | **Laminate AC4/AC5 vs Waterproof SPC Flooring Cost & Installation Guide** | Check live price on website | [Read Guide](./products/parquet-spc-flooring-price-in-nepal.md) | [View Product ↗](https://www.bjsconstruction.com.np/blog/parquet-spc-flooring-price-in-nepal/) |
 | 2026-12-24 | **नक्सा पास को लागत नेपालमा** | Check live price on website | [Read Guide](./products/naksa-pass-cost-nepal.md) | [View Product ↗](https://www.bjsconstruction.com.np/blog/naksa-pass-cost-nepal/) |
 | 2026-12-24 | **Why 78% of Busy Kathmandu Homeowners Now Prefer Fixed-BOQ Turnkey Contracts** | Check live price on website | [Read Guide](./products/labour-contract-vs-turnkey-material-contract-nepal.md) | [View Product ↗](https://www.bjsconstruction.com.np/blog/labour-contract-vs-turnkey-material-contract-nepal/) |
 | 2026-12-24 | **Power of Attorney (Warisnama), Milestone Escrow Payments & Weekly Video Audits** | Check live price on website | [Read Guide](./products/nrn-guide-building-house-in-kathmandu-from-abroad.md) | [View Product ↗](https://www.bjsconstruction.com.np/blog/nrn-guide-building-house-in-kathmandu-from-abroad/) |
