@@ -1,9 +1,14 @@
-# BJS Construction — Complete SEO Product Guides Index (20 Products)
+# BJS Construction — Complete SEO Product Guides Index (25 Products)
 
 Official Store: **[https://www.bjsconstruction.com.np/](https://www.bjsconstruction.com.np/)** · Auto-updated daily (+5 fresh products/day at 8:00 AM Nepal Time).
 
 | Date | Product Name | Price in Nepal | SEO Guide | Official Link |
 |---|---|---|---|---|
+| 2026-12-26 | **छाना वाटरप्रुफिङ को लागत नेपालमा** | Check live price on website | [Read Guide](./products/roof-waterproofing-cost-nepal.md) | [View Product ↗](https://www.bjsconstruction.com.np/blog/roof-waterproofing-cost-nepal/) |
+| 2026-12-26 | **Sika TopSeal, SikaLatex, Sikagard & Membrane Rates in Kathmandu** | Check live price on website | [Read Guide](./products/sika-waterproofing-chemical-price-list-nepal.md) | [View Product ↗](https://www.bjsconstruction.com.np/blog/sika-waterproofing-chemical-price-list-nepal/) |
+| 2026-12-26 | **Shuttering, Rebar Chair Bars, Cover Blocks, Electrical Conduit & Curing Rules** | Check live price on website | [Read Guide](./products/slab-dhalan-checklist-before-concreting-nepal.md) | [View Product ↗](https://www.bjsconstruction.com.np/blog/slab-dhalan-checklist-before-concreting-nepal/) |
+| 2026-12-26 | **SPT Borehole Testing, Bearing Capacity & Foundation Selection in Kathmandu** | Check live price on website | [Read Guide](./products/soil-testing-cost-and-process-in-kathmandu-valley.md) | [View Product ↗](https://www.bjsconstruction.com.np/blog/soil-testing-cost-and-process-in-kathmandu-valley/) |
+| 2026-12-26 | **M20 & M25 Ready-Mix Concrete (RMC) Dhalan Cost vs Site Mixing in Nepal** | Check live price on website | [Read Guide](./products/ready-mix-concrete-rmc-price-in-kathmandu.md) | [View Product ↗](https://www.bjsconstruction.com.np/blog/ready-mix-concrete-rmc-price-in-kathmandu/) |
 | 2026-12-25 | **प्रिफ्याब घर को लागत नेपालमा** | Check live price on website | [Read Guide](./products/prefab-house-cost-nepal.md) | [View Product ↗](https://www.bjsconstruction.com.np/blog/prefab-house-cost-nepal/) |
 | 2026-12-25 | **Updated 2026 OPC & PPC Cement Price List in Nepal for House Construction** | Check live price on website | [Read Guide](./products/opc-ppc-cement-price-in-nepal-2026.md) | [View Product ↗](https://www.bjsconstruction.com.np/blog/opc-ppc-cement-price-in-nepal-2026/) |
 | 2026-12-25 | **NBC 105:2020 Structural Rules: 12x12 vs 14x14 Inch RCC Column & Rebar Guide** | Check live price on website | [Read Guide](./products/pillar-column-size-for-residential-house-nepal.md) | [View Product ↗](https://www.bjsconstruction.com.np/blog/pillar-column-size-for-residential-house-nepal/) |
