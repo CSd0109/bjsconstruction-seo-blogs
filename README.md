@@ -6,10 +6,15 @@ Automated daily SEO content & product guide repository for **BJS Construction** 
 
 ---
 
-## Latest Product SEO Guides (25 live — [View Full Index](./PRODUCTS_INDEX.md))
+## Latest Product SEO Guides (30 live — [View Full Index](./PRODUCTS_INDEX.md))
 
 | Date | Product | Price in Nepal | Guide | Official Page |
 |---|---|---|---|---|
+| 2026-12-27 | **छत वाटरप्रुफिङ को लागत नेपालमा** | Check live price on website | [Read Guide](./products/terrace-waterproofing-cost-nepal.md) | [Order / View ↗](https://www.bjsconstruction.com.np/blog/terrace-waterproofing-cost-nepal/) |
+| 2026-12-27 | **SY प्यानल घर को लागत नेपालमा** | Check live price on website | [Read Guide](./products/sy-panel-house-cost-nepal.md) | [Order / View ↗](https://www.bjsconstruction.com.np/blog/sy-panel-house-cost-nepal/) |
+| 2026-12-27 | **How to Identify Genuine Grade 304 Stainless Steel Railing & Current Rates** | Check live price on website | [Read Guide](./products/ss-304-stainless-steel-railing-price-nepal.md) | [Order / View ↗](https://www.bjsconstruction.com.np/blog/ss-304-stainless-steel-railing-price-nepal/) |
+| 2026-12-27 | **Frameless, Spigot & SS-Post Toughened Glass Balustrade Cost in Kathmandu** | Check live price on website | [Read Guide](./products/toughened-glass-railing-price-per-rft-nepal.md) | [Order / View ↗](https://www.bjsconstruction.com.np/blog/toughened-glass-railing-price-per-rft-nepal/) |
+| 2026-12-27 | **2026 Fe 500D TMT Rebar Price per Kg & Steel Calculation per Sq. Ft.** | Check live price on website | [Read Guide](./products/tmt-steel-rod-price-in-nepal-2026.md) | [Order / View ↗](https://www.bjsconstruction.com.np/blog/tmt-steel-rod-price-in-nepal-2026/) |
 | 2026-12-26 | **छाना वाटरप्रुफिङ को लागत नेपालमा** | Check live price on website | [Read Guide](./products/roof-waterproofing-cost-nepal.md) | [Order / View ↗](https://www.bjsconstruction.com.np/blog/roof-waterproofing-cost-nepal/) |
 | 2026-12-26 | **Sika TopSeal, SikaLatex, Sikagard & Membrane Rates in Kathmandu** | Check live price on website | [Read Guide](./products/sika-waterproofing-chemical-price-list-nepal.md) | [Order / View ↗](https://www.bjsconstruction.com.np/blog/sika-waterproofing-chemical-price-list-nepal/) |
 | 2026-12-26 | **Shuttering, Rebar Chair Bars, Cover Blocks, Electrical Conduit & Curing Rules** | Check live price on website | [Read Guide](./products/slab-dhalan-checklist-before-concreting-nepal.md) | [Order / View ↗](https://www.bjsconstruction.com.np/blog/slab-dhalan-checklist-before-concreting-nepal/) |
@@ -25,18 +30,14 @@ Automated daily SEO content & product guide repository for **BJS Construction** 
 | 2026-12-24 | **Power of Attorney (Warisnama), Milestone Escrow Payments & Weekly Video Audits** | Check live price on website | [Read Guide](./products/nrn-guide-building-house-in-kathmandu-from-abroad.md) | [Order / View ↗](https://www.bjsconstruction.com.np/blog/nrn-guide-building-house-in-kathmandu-from-abroad/) |
 | 2026-12-24 | **Marine Ply, HDHMR, Acrylic & Quartz Countertop Modular Kitchen Cost Nepal** | Check live price on website | [Read Guide](./products/modular-kitchen-cost-in-nepal-2026.md) | [Order / View ↗](https://www.bjsconstruction.com.np/blog/modular-kitchen-cost-in-nepal-2026/) |
 | 2026-12-24 | **Can You Build on 2 or 2.5 Aana? Municipal Frontage & Ground Coverage Rules** | Check live price on website | [Read Guide](./products/minimum-land-area-to-build-house-in-kathmandu.md) | [Order / View ↗](https://www.bjsconstruction.com.np/blog/minimum-land-area-to-build-house-in-kathmandu/) |
-| 2026-12-23 | **घर निर्माण को लागत नेपालमा** | Check live price on website | [Read Guide](./products/house-construction-cost-nepal.md) | [Order / View ↗](https://www.bjsconstruction.com.np/blog/house-construction-cost-nepal/) |
-| 2026-12-23 | **आना ↔ वर्ग फिट कन्भर्टर** | Check live price on website | [Read Guide](./products/area-converter.md) | [Order / View ↗](https://www.bjsconstruction.com.np/area-converter/) |
-| 2026-12-23 | **Realistic Civil + Finishing Cost Breakdown for a 3 Aana Plot in Nepal** | Check live price on website | [Read Guide](./products/cost-to-build-house-on-3-aana-land-in-nepal.md) | [Order / View ↗](https://www.bjsconstruction.com.np/blog/cost-to-build-house-on-3-aana-land-in-nepal/) |
-| 2026-12-23 | **KMC, Lalitpur & Bhaktapur Right-of-Way (ROW), Setback & Height Rules Explained** | Check live price on website | [Read Guide](./products/kathmandu-municipality-building-bylaws-setback-far.md) | [Order / View ↗](https://www.bjsconstruction.com.np/blog/kathmandu-municipality-building-bylaws-setback-far/) |
-| 2026-12-23 | **How to Prepare Engineer Valuation & Municipal Naksa File for Nepal Bank Loans** | Check live price on website | [Read Guide](./products/home-construction-loan-in-nepal-banks-documents.md) | [Order / View ↗](https://www.bjsconstruction.com.np/blog/home-construction-loan-in-nepal-banks-documents/) |
 
 ---
 
-## Pillar Buying Guides & Blogs (6 live in `blogs/`)
+## Pillar Buying Guides & Blogs (7 live in `blogs/`)
 
 | Date | Guide Title | Primary Keyword | Read |
 |---|---|---|---|
+| 2026-12-27 | **Tokha Ebps: Complete Online Naksa Pass Process, Documents & Fees (2026)** | `tokha ebps` | [Read Guide](./blogs/tokha-ebps.md) |
 | 2026-12-26 | **Suryabinayak Ebps: Complete Online Naksa Pass Process, Documents & Fees (2026)** | `suryabinayak ebps` | [Read Guide](./blogs/suryabinayak-ebps.md) |
 | 2026-12-25 | **Ebps Pokhara: Complete Online Naksa Pass Process, Documents & Fees (2026)** | `ebps pokhara` | [Read Guide](./blogs/ebps-pokhara.md) |
 | 2026-12-24 | **Ebps Kageshwori: Complete Online Naksa Pass Process, Documents & Fees (2026)** | `ebps kageshwori` | [Read Guide](./blogs/ebps-kageshwori.md) |

@@ -1,9 +1,14 @@
-# BJS Construction — Complete SEO Product Guides Index (25 Products)
+# BJS Construction — Complete SEO Product Guides Index (30 Products)
 
 Official Store: **[https://www.bjsconstruction.com.np/](https://www.bjsconstruction.com.np/)** · Auto-updated daily (+5 fresh products/day at 8:00 AM Nepal Time).
 
 | Date | Product Name | Price in Nepal | SEO Guide | Official Link |
 |---|---|---|---|---|
+| 2026-12-27 | **छत वाटरप्रुफिङ को लागत नेपालमा** | Check live price on website | [Read Guide](./products/terrace-waterproofing-cost-nepal.md) | [View Product ↗](https://www.bjsconstruction.com.np/blog/terrace-waterproofing-cost-nepal/) |
+| 2026-12-27 | **SY प्यानल घर को लागत नेपालमा** | Check live price on website | [Read Guide](./products/sy-panel-house-cost-nepal.md) | [View Product ↗](https://www.bjsconstruction.com.np/blog/sy-panel-house-cost-nepal/) |
+| 2026-12-27 | **How to Identify Genuine Grade 304 Stainless Steel Railing & Current Rates** | Check live price on website | [Read Guide](./products/ss-304-stainless-steel-railing-price-nepal.md) | [View Product ↗](https://www.bjsconstruction.com.np/blog/ss-304-stainless-steel-railing-price-nepal/) |
+| 2026-12-27 | **Frameless, Spigot & SS-Post Toughened Glass Balustrade Cost in Kathmandu** | Check live price on website | [Read Guide](./products/toughened-glass-railing-price-per-rft-nepal.md) | [View Product ↗](https://www.bjsconstruction.com.np/blog/toughened-glass-railing-price-per-rft-nepal/) |
+| 2026-12-27 | **2026 Fe 500D TMT Rebar Price per Kg & Steel Calculation per Sq. Ft.** | Check live price on website | [Read Guide](./products/tmt-steel-rod-price-in-nepal-2026.md) | [View Product ↗](https://www.bjsconstruction.com.np/blog/tmt-steel-rod-price-in-nepal-2026/) |
 | 2026-12-26 | **छाना वाटरप्रुफिङ को लागत नेपालमा** | Check live price on website | [Read Guide](./products/roof-waterproofing-cost-nepal.md) | [View Product ↗](https://www.bjsconstruction.com.np/blog/roof-waterproofing-cost-nepal/) |
 | 2026-12-26 | **Sika TopSeal, SikaLatex, Sikagard & Membrane Rates in Kathmandu** | Check live price on website | [Read Guide](./products/sika-waterproofing-chemical-price-list-nepal.md) | [View Product ↗](https://www.bjsconstruction.com.np/blog/sika-waterproofing-chemical-price-list-nepal/) |
 | 2026-12-26 | **Shuttering, Rebar Chair Bars, Cover Blocks, Electrical Conduit & Curing Rules** | Check live price on website | [Read Guide](./products/slab-dhalan-checklist-before-concreting-nepal.md) | [View Product ↗](https://www.bjsconstruction.com.np/blog/slab-dhalan-checklist-before-concreting-nepal/) |
