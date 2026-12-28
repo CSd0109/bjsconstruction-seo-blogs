@@ -29,7 +29,12 @@
     "https://www.bjsconstruction.com.np/blog/sy-panel-house-cost-nepal/",
     "https://www.bjsconstruction.com.np/blog/terrace-waterproofing-cost-nepal/",
     "https://www.bjsconstruction.com.np/blog/tmt-steel-rod-price-in-nepal-2026/",
-    "https://www.bjsconstruction.com.np/blog/toughened-glass-railing-price-per-rft-nepal/"
+    "https://www.bjsconstruction.com.np/blog/toughened-glass-railing-price-per-rft-nepal/",
+    "https://www.bjsconstruction.com.np/blog/upvc-windows-price-per-sqft-in-nepal/",
+    "https://www.bjsconstruction.com.np/blog/waterproofing-cost-nepal/",
+    "https://www.bjsconstruction.com.np/blog/waterproofing-membrane-sheet-price-nepal/",
+    "https://www.bjsconstruction.com.np/calculators/",
+    "https://www.bjsconstruction.com.np/cost-calculator/"
   ],
   "history": [
     {
@@ -211,6 +216,36 @@
       "name": "Frameless, Spigot & SS-Post Toughened Glass Balustrade Cost in Kathmandu",
       "file": "products/toughened-glass-railing-price-per-rft-nepal.md",
       "url": "https://www.bjsconstruction.com.np/blog/toughened-glass-railing-price-per-rft-nepal/"
+    },
+    {
+      "date": "2026-12-28",
+      "name": "Single vs Double Glazed uPVC Window Profiles & Soundproofing Cost in Nepal",
+      "file": "products/upvc-windows-price-per-sqft-in-nepal.md",
+      "url": "https://www.bjsconstruction.com.np/blog/upvc-windows-price-per-sqft-in-nepal/"
+    },
+    {
+      "date": "2026-12-28",
+      "name": "वाटरप्रुफिङ को लागत नेपालमा",
+      "file": "products/waterproofing-cost-nepal.md",
+      "url": "https://www.bjsconstruction.com.np/blog/waterproofing-cost-nepal/"
+    },
+    {
+      "date": "2026-12-28",
+      "name": "3mm/4mm Torch-On APP Membrane vs Liquid PU Waterproofing Cost in Nepal",
+      "file": "products/waterproofing-membrane-sheet-price-nepal.md",
+      "url": "https://www.bjsconstruction.com.np/blog/waterproofing-membrane-sheet-price-nepal/"
+    },
+    {
+      "date": "2026-12-28",
+      "name": "Interactive Construction Cost, Naksa Permit & Land Area Calculators",
+      "file": "products/calculators.md",
+      "url": "https://www.bjsconstruction.com.np/calculators/"
+    },
+    {
+      "date": "2026-12-28",
+      "name": "Nepal House Construction Cost Calculator",
+      "file": "products/cost-calculator.md",
+      "url": "https://www.bjsconstruction.com.np/cost-calculator/"
     }
   ]
 }

@@ -1,9 +1,14 @@
-# BJS Construction — Complete SEO Product Guides Index (30 Products)
+# BJS Construction — Complete SEO Product Guides Index (35 Products)
 
 Official Store: **[https://www.bjsconstruction.com.np/](https://www.bjsconstruction.com.np/)** · Auto-updated daily (+5 fresh products/day at 8:00 AM Nepal Time).
 
 | Date | Product Name | Price in Nepal | SEO Guide | Official Link |
 |---|---|---|---|---|
+| 2026-12-28 | **वाटरप्रुफिङ को लागत नेपालमा** | Check live price on website | [Read Guide](./products/waterproofing-cost-nepal.md) | [View Product ↗](https://www.bjsconstruction.com.np/blog/waterproofing-cost-nepal/) |
+| 2026-12-28 | **Single vs Double Glazed uPVC Window Profiles & Soundproofing Cost in Nepal** | Check live price on website | [Read Guide](./products/upvc-windows-price-per-sqft-in-nepal.md) | [View Product ↗](https://www.bjsconstruction.com.np/blog/upvc-windows-price-per-sqft-in-nepal/) |
+| 2026-12-28 | **Nepal House Construction Cost Calculator** | Check live price on website | [Read Guide](./products/cost-calculator.md) | [View Product ↗](https://www.bjsconstruction.com.np/cost-calculator/) |
+| 2026-12-28 | **Interactive Construction Cost, Naksa Permit & Land Area Calculators** | Check live price on website | [Read Guide](./products/calculators.md) | [View Product ↗](https://www.bjsconstruction.com.np/calculators/) |
+| 2026-12-28 | **3mm/4mm Torch-On APP Membrane vs Liquid PU Waterproofing Cost in Nepal** | Check live price on website | [Read Guide](./products/waterproofing-membrane-sheet-price-nepal.md) | [View Product ↗](https://www.bjsconstruction.com.np/blog/waterproofing-membrane-sheet-price-nepal/) |
 | 2026-12-27 | **छत वाटरप्रुफिङ को लागत नेपालमा** | Check live price on website | [Read Guide](./products/terrace-waterproofing-cost-nepal.md) | [View Product ↗](https://www.bjsconstruction.com.np/blog/terrace-waterproofing-cost-nepal/) |
 | 2026-12-27 | **SY प्यानल घर को लागत नेपालमा** | Check live price on website | [Read Guide](./products/sy-panel-house-cost-nepal.md) | [View Product ↗](https://www.bjsconstruction.com.np/blog/sy-panel-house-cost-nepal/) |
 | 2026-12-27 | **How to Identify Genuine Grade 304 Stainless Steel Railing & Current Rates** | Check live price on website | [Read Guide](./products/ss-304-stainless-steel-railing-price-nepal.md) | [View Product ↗](https://www.bjsconstruction.com.np/blog/ss-304-stainless-steel-railing-price-nepal/) |
