@@ -1,9 +1,14 @@
-# BJS Construction — Complete SEO Product Guides Index (35 Products)
+# BJS Construction — Complete SEO Product Guides Index (40 Products)
 
 Official Store: **[https://www.bjsconstruction.com.np/](https://www.bjsconstruction.com.np/)** · Auto-updated daily (+5 fresh products/day at 8:00 AM Nepal Time).
 
 | Date | Product Name | Price in Nepal | SEO Guide | Official Link |
 |---|---|---|---|---|
+| 2026-12-29 | **Local Budhanilkantha Home Builders Serving Bhangal & Chunikhel** | Check live price on website | [Read Guide](./products/house-construction-bhangal.md) | [View Product ↗](https://www.bjsconstruction.com.np/house-construction-bhangal/) |
+| 2026-12-29 | **Lalitpur मा घर निर्माण** | Check live price on website | [Read Guide](./products/house-construction-lalitpur.md) | [View Product ↗](https://www.bjsconstruction.com.np/house-construction-lalitpur/) |
+| 2026-12-29 | **Kathmandu मा घर निर्माण** | Check live price on website | [Read Guide](./products/house-construction-kathmandu.md) | [View Product ↗](https://www.bjsconstruction.com.np/house-construction-kathmandu/) |
+| 2026-12-29 | **Bhaktapur मा घर निर्माण** | Check live price on website | [Read Guide](./products/house-construction-bhaktapur.md) | [View Product ↗](https://www.bjsconstruction.com.np/house-construction-bhaktapur/) |
+| 2026-12-29 | **2026 Nepal Construction Cost Guides & Per Sq. Ft. Rate Cards** | Check live price on website | [Read Guide](./products/cost-guides.md) | [View Product ↗](https://www.bjsconstruction.com.np/cost-guides/) |
 | 2026-12-28 | **वाटरप्रुफिङ को लागत नेपालमा** | Check live price on website | [Read Guide](./products/waterproofing-cost-nepal.md) | [View Product ↗](https://www.bjsconstruction.com.np/blog/waterproofing-cost-nepal/) |
 | 2026-12-28 | **Single vs Double Glazed uPVC Window Profiles & Soundproofing Cost in Nepal** | Check live price on website | [Read Guide](./products/upvc-windows-price-per-sqft-in-nepal.md) | [View Product ↗](https://www.bjsconstruction.com.np/blog/upvc-windows-price-per-sqft-in-nepal/) |
 | 2026-12-28 | **Nepal House Construction Cost Calculator** | Check live price on website | [Read Guide](./products/cost-calculator.md) | [View Product ↗](https://www.bjsconstruction.com.np/cost-calculator/) |

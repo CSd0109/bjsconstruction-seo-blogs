@@ -34,7 +34,12 @@
     "https://www.bjsconstruction.com.np/blog/waterproofing-cost-nepal/",
     "https://www.bjsconstruction.com.np/blog/waterproofing-membrane-sheet-price-nepal/",
     "https://www.bjsconstruction.com.np/calculators/",
-    "https://www.bjsconstruction.com.np/cost-calculator/"
+    "https://www.bjsconstruction.com.np/cost-calculator/",
+    "https://www.bjsconstruction.com.np/cost-guides/",
+    "https://www.bjsconstruction.com.np/house-construction-bhaktapur/",
+    "https://www.bjsconstruction.com.np/house-construction-bhangal/",
+    "https://www.bjsconstruction.com.np/house-construction-kathmandu/",
+    "https://www.bjsconstruction.com.np/house-construction-lalitpur/"
   ],
   "history": [
     {
@@ -246,6 +251,36 @@
       "name": "Nepal House Construction Cost Calculator",
       "file": "products/cost-calculator.md",
       "url": "https://www.bjsconstruction.com.np/cost-calculator/"
+    },
+    {
+      "date": "2026-12-29",
+      "name": "2026 Nepal Construction Cost Guides & Per Sq. Ft. Rate Cards",
+      "file": "products/cost-guides.md",
+      "url": "https://www.bjsconstruction.com.np/cost-guides/"
+    },
+    {
+      "date": "2026-12-29",
+      "name": "Bhaktapur मा घर निर्माण",
+      "file": "products/house-construction-bhaktapur.md",
+      "url": "https://www.bjsconstruction.com.np/house-construction-bhaktapur/"
+    },
+    {
+      "date": "2026-12-29",
+      "name": "Local Budhanilkantha Home Builders Serving Bhangal & Chunikhel",
+      "file": "products/house-construction-bhangal.md",
+      "url": "https://www.bjsconstruction.com.np/house-construction-bhangal/"
+    },
+    {
+      "date": "2026-12-29",
+      "name": "Kathmandu मा घर निर्माण",
+      "file": "products/house-construction-kathmandu.md",
+      "url": "https://www.bjsconstruction.com.np/house-construction-kathmandu/"
+    },
+    {
+      "date": "2026-12-29",
+      "name": "Lalitpur मा घर निर्माण",
+      "file": "products/house-construction-lalitpur.md",
+      "url": "https://www.bjsconstruction.com.np/house-construction-lalitpur/"
     }
   ]
 }
