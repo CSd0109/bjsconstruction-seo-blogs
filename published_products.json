@@ -39,7 +39,12 @@
     "https://www.bjsconstruction.com.np/house-construction-bhaktapur/",
     "https://www.bjsconstruction.com.np/house-construction-bhangal/",
     "https://www.bjsconstruction.com.np/house-construction-kathmandu/",
-    "https://www.bjsconstruction.com.np/house-construction-lalitpur/"
+    "https://www.bjsconstruction.com.np/house-construction-lalitpur/",
+    "https://www.bjsconstruction.com.np/house-design/",
+    "https://www.bjsconstruction.com.np/house-design/1-5-storey-house-design-nepal/",
+    "https://www.bjsconstruction.com.np/house-design/1-storey-ground-floor-house-design-nepal/",
+    "https://www.bjsconstruction.com.np/house-design/2-5-aana-house-design-nepal/",
+    "https://www.bjsconstruction.com.np/house-design/2-5-storey-house-design-nepal/"
   ],
   "history": [
     {
@@ -281,6 +286,36 @@
       "name": "Lalitpur मा घर निर्माण",
       "file": "products/house-construction-lalitpur.md",
       "url": "https://www.bjsconstruction.com.np/house-construction-lalitpur/"
+    },
+    {
+      "date": "2026-12-30",
+      "name": "Nepal House Design & Vastu Floor Plans by Plot Size (Aana)",
+      "file": "products/house-design.md",
+      "url": "https://www.bjsconstruction.com.np/house-design/"
+    },
+    {
+      "date": "2026-12-30",
+      "name": "1.5 Storey Compact Family House Design in Nepal",
+      "file": "products/1-5-storey-house-design-nepal.md",
+      "url": "https://www.bjsconstruction.com.np/house-design/1-5-storey-house-design-nepal/"
+    },
+    {
+      "date": "2026-12-30",
+      "name": "Single Storey Ground Floor House Design & Cost in Nepal",
+      "file": "products/1-storey-ground-floor-house-design-nepal.md",
+      "url": "https://www.bjsconstruction.com.np/house-design/1-storey-ground-floor-house-design-nepal/"
+    },
+    {
+      "date": "2026-12-30",
+      "name": "2.5 Aana House Design & Space-Smart Floor Plan in Nepal",
+      "file": "products/2-5-aana-house-design-nepal.md",
+      "url": "https://www.bjsconstruction.com.np/house-design/2-5-aana-house-design-nepal/"
+    },
+    {
+      "date": "2026-12-30",
+      "name": "2.5 Storey Residential House Design & Cost in Kathmandu",
+      "file": "products/2-5-storey-house-design-nepal.md",
+      "url": "https://www.bjsconstruction.com.np/house-design/2-5-storey-house-design-nepal/"
     }
   ]
 }

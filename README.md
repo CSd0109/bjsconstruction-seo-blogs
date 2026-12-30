@@ -6,10 +6,15 @@ Automated daily SEO content & product guide repository for **BJS Construction** 
 
 ---
 
-## Latest Product SEO Guides (40 live — [View Full Index](./PRODUCTS_INDEX.md))
+## Latest Product SEO Guides (45 live — [View Full Index](./PRODUCTS_INDEX.md))
 
 | Date | Product | Price in Nepal | Guide | Official Page |
 |---|---|---|---|---|
+| 2026-12-30 | **Single Storey Ground Floor House Design & Cost in Nepal** | Check live price on website | [Read Guide](./products/1-storey-ground-floor-house-design-nepal.md) | [Order / View ↗](https://www.bjsconstruction.com.np/house-design/1-storey-ground-floor-house-design-nepal/) |
+| 2026-12-30 | **Nepal House Design & Vastu Floor Plans by Plot Size (Aana)** | Check live price on website | [Read Guide](./products/house-design.md) | [Order / View ↗](https://www.bjsconstruction.com.np/house-design/) |
+| 2026-12-30 | **2.5 Storey Residential House Design & Cost in Kathmandu** | Check live price on website | [Read Guide](./products/2-5-storey-house-design-nepal.md) | [Order / View ↗](https://www.bjsconstruction.com.np/house-design/2-5-storey-house-design-nepal/) |
+| 2026-12-30 | **2.5 Aana House Design & Space-Smart Floor Plan in Nepal** | Check live price on website | [Read Guide](./products/2-5-aana-house-design-nepal.md) | [Order / View ↗](https://www.bjsconstruction.com.np/house-design/2-5-aana-house-design-nepal/) |
+| 2026-12-30 | **1.5 Storey Compact Family House Design in Nepal** | Check live price on website | [Read Guide](./products/1-5-storey-house-design-nepal.md) | [Order / View ↗](https://www.bjsconstruction.com.np/house-design/1-5-storey-house-design-nepal/) |
 | 2026-12-29 | **Local Budhanilkantha Home Builders Serving Bhangal & Chunikhel** | Check live price on website | [Read Guide](./products/house-construction-bhangal.md) | [Order / View ↗](https://www.bjsconstruction.com.np/house-construction-bhangal/) |
 | 2026-12-29 | **Lalitpur मा घर निर्माण** | Check live price on website | [Read Guide](./products/house-construction-lalitpur.md) | [Order / View ↗](https://www.bjsconstruction.com.np/house-construction-lalitpur/) |
 | 2026-12-29 | **Kathmandu मा घर निर्माण** | Check live price on website | [Read Guide](./products/house-construction-kathmandu.md) | [Order / View ↗](https://www.bjsconstruction.com.np/house-construction-kathmandu/) |
@@ -25,18 +30,14 @@ Automated daily SEO content & product guide repository for **BJS Construction** 
 | 2026-12-27 | **How to Identify Genuine Grade 304 Stainless Steel Railing & Current Rates** | Check live price on website | [Read Guide](./products/ss-304-stainless-steel-railing-price-nepal.md) | [Order / View ↗](https://www.bjsconstruction.com.np/blog/ss-304-stainless-steel-railing-price-nepal/) |
 | 2026-12-27 | **Frameless, Spigot & SS-Post Toughened Glass Balustrade Cost in Kathmandu** | Check live price on website | [Read Guide](./products/toughened-glass-railing-price-per-rft-nepal.md) | [Order / View ↗](https://www.bjsconstruction.com.np/blog/toughened-glass-railing-price-per-rft-nepal/) |
 | 2026-12-27 | **2026 Fe 500D TMT Rebar Price per Kg & Steel Calculation per Sq. Ft.** | Check live price on website | [Read Guide](./products/tmt-steel-rod-price-in-nepal-2026.md) | [Order / View ↗](https://www.bjsconstruction.com.np/blog/tmt-steel-rod-price-in-nepal-2026/) |
-| 2026-12-26 | **छाना वाटरप्रुफिङ को लागत नेपालमा** | Check live price on website | [Read Guide](./products/roof-waterproofing-cost-nepal.md) | [Order / View ↗](https://www.bjsconstruction.com.np/blog/roof-waterproofing-cost-nepal/) |
-| 2026-12-26 | **Sika TopSeal, SikaLatex, Sikagard & Membrane Rates in Kathmandu** | Check live price on website | [Read Guide](./products/sika-waterproofing-chemical-price-list-nepal.md) | [Order / View ↗](https://www.bjsconstruction.com.np/blog/sika-waterproofing-chemical-price-list-nepal/) |
-| 2026-12-26 | **Shuttering, Rebar Chair Bars, Cover Blocks, Electrical Conduit & Curing Rules** | Check live price on website | [Read Guide](./products/slab-dhalan-checklist-before-concreting-nepal.md) | [Order / View ↗](https://www.bjsconstruction.com.np/blog/slab-dhalan-checklist-before-concreting-nepal/) |
-| 2026-12-26 | **SPT Borehole Testing, Bearing Capacity & Foundation Selection in Kathmandu** | Check live price on website | [Read Guide](./products/soil-testing-cost-and-process-in-kathmandu-valley.md) | [Order / View ↗](https://www.bjsconstruction.com.np/blog/soil-testing-cost-and-process-in-kathmandu-valley/) |
-| 2026-12-26 | **M20 & M25 Ready-Mix Concrete (RMC) Dhalan Cost vs Site Mixing in Nepal** | Check live price on website | [Read Guide](./products/ready-mix-concrete-rmc-price-in-kathmandu.md) | [Order / View ↗](https://www.bjsconstruction.com.np/blog/ready-mix-concrete-rmc-price-in-kathmandu/) |
 
 ---
 
-## Pillar Buying Guides & Blogs (9 live in `blogs/`)
+## Pillar Buying Guides & Blogs (10 live in `blogs/`)
 
 | Date | Guide Title | Primary Keyword | Read |
 |---|---|---|---|
+| 2026-12-30 | **Kageshwori Ebps: Online Naksa Pass Process, Documents & Fees (2026)** | `kageshwori ebps` | [Read Guide](./blogs/kageshwori-ebps.md) |
 | 2026-12-29 | **1.5 Floor House Design In Nepal: Complete Guide, Benefits & Best Options in Nepal (2026)** | `1.5 floor house design in nepal` | [Read Guide](./blogs/1-5-floor-house-design-in-nepal.md) |
 | 2026-12-28 | **4 Room House | Sy Panel Nepal Price: Complete Guide, Benefits & Best Options in Nepal (2026)** | `4 room house | sy panel nepal price` | [Read Guide](./blogs/4-room-house-sy-panel-nepal-price.md) |
 | 2026-12-27 | **Tokha Ebps: Complete Online Naksa Pass Process, Documents & Fees (2026)** | `tokha ebps` | [Read Guide](./blogs/tokha-ebps.md) |
