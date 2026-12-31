@@ -44,7 +44,12 @@
     "https://www.bjsconstruction.com.np/house-design/1-5-storey-house-design-nepal/",
     "https://www.bjsconstruction.com.np/house-design/1-storey-ground-floor-house-design-nepal/",
     "https://www.bjsconstruction.com.np/house-design/2-5-aana-house-design-nepal/",
-    "https://www.bjsconstruction.com.np/house-design/2-5-storey-house-design-nepal/"
+    "https://www.bjsconstruction.com.np/house-design/2-5-storey-house-design-nepal/",
+    "https://www.bjsconstruction.com.np/house-design/3-5-aana-house-design-nepal/",
+    "https://www.bjsconstruction.com.np/house-design/3-5-storey-rental-house-design-kathmandu/",
+    "https://www.bjsconstruction.com.np/house-design/3-aana-house-design-nepal/",
+    "https://www.bjsconstruction.com.np/house-design/4-aana-house-design-nepal/",
+    "https://www.bjsconstruction.com.np/house-design/5-aana-house-design-nepal/"
   ],
   "history": [
     {
@@ -316,6 +321,36 @@
       "name": "2.5 Storey Residential House Design & Cost in Kathmandu",
       "file": "products/2-5-storey-house-design-nepal.md",
       "url": "https://www.bjsconstruction.com.np/house-design/2-5-storey-house-design-nepal/"
+    },
+    {
+      "date": "2026-12-31",
+      "name": "3.5 Aana Residential & Rental House Design in Nepal",
+      "file": "products/3-5-aana-house-design-nepal.md",
+      "url": "https://www.bjsconstruction.com.np/house-design/3-5-aana-house-design-nepal/"
+    },
+    {
+      "date": "2026-12-31",
+      "name": "3.5 Storey High-Yield Rental + Family Duplex Plan in Kathmandu",
+      "file": "products/3-5-storey-rental-house-design-kathmandu.md",
+      "url": "https://www.bjsconstruction.com.np/house-design/3-5-storey-rental-house-design-kathmandu/"
+    },
+    {
+      "date": "2026-12-31",
+      "name": "3 Aana Modern House Design in Kathmandu with Car Parking",
+      "file": "products/3-aana-house-design-nepal.md",
+      "url": "https://www.bjsconstruction.com.np/house-design/3-aana-house-design-nepal/"
+    },
+    {
+      "date": "2026-12-31",
+      "name": "4 Aana Modern Pillar House Design & Vastu Layout in Nepal",
+      "file": "products/4-aana-house-design-nepal.md",
+      "url": "https://www.bjsconstruction.com.np/house-design/4-aana-house-design-nepal/"
+    },
+    {
+      "date": "2026-12-31",
+      "name": "5 Aana Modern Bungalow & Family Residence Design in Nepal",
+      "file": "products/5-aana-house-design-nepal.md",
+      "url": "https://www.bjsconstruction.com.np/house-design/5-aana-house-design-nepal/"
     }
   ]
 }

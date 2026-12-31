@@ -1,9 +1,14 @@
-# BJS Construction — Complete SEO Product Guides Index (45 Products)
+# BJS Construction — Complete SEO Product Guides Index (50 Products)
 
 Official Store: **[https://www.bjsconstruction.com.np/](https://www.bjsconstruction.com.np/)** · Auto-updated daily (+5 fresh products/day at 8:00 AM Nepal Time).
 
 | Date | Product Name | Price in Nepal | SEO Guide | Official Link |
 |---|---|---|---|---|
+| 2026-12-31 | **5 Aana Modern Bungalow & Family Residence Design in Nepal** | Check live price on website | [Read Guide](./products/5-aana-house-design-nepal.md) | [View Product ↗](https://www.bjsconstruction.com.np/house-design/5-aana-house-design-nepal/) |
+| 2026-12-31 | **4 Aana Modern Pillar House Design & Vastu Layout in Nepal** | Check live price on website | [Read Guide](./products/4-aana-house-design-nepal.md) | [View Product ↗](https://www.bjsconstruction.com.np/house-design/4-aana-house-design-nepal/) |
+| 2026-12-31 | **3.5 Storey High-Yield Rental + Family Duplex Plan in Kathmandu** | Check live price on website | [Read Guide](./products/3-5-storey-rental-house-design-kathmandu.md) | [View Product ↗](https://www.bjsconstruction.com.np/house-design/3-5-storey-rental-house-design-kathmandu/) |
+| 2026-12-31 | **3.5 Aana Residential & Rental House Design in Nepal** | Check live price on website | [Read Guide](./products/3-5-aana-house-design-nepal.md) | [View Product ↗](https://www.bjsconstruction.com.np/house-design/3-5-aana-house-design-nepal/) |
+| 2026-12-31 | **3 Aana Modern House Design in Kathmandu with Car Parking** | Check live price on website | [Read Guide](./products/3-aana-house-design-nepal.md) | [View Product ↗](https://www.bjsconstruction.com.np/house-design/3-aana-house-design-nepal/) |
 | 2026-12-30 | **Single Storey Ground Floor House Design & Cost in Nepal** | Check live price on website | [Read Guide](./products/1-storey-ground-floor-house-design-nepal.md) | [View Product ↗](https://www.bjsconstruction.com.np/house-design/1-storey-ground-floor-house-design-nepal/) |
 | 2026-12-30 | **Nepal House Design & Vastu Floor Plans by Plot Size (Aana)** | Check live price on website | [Read Guide](./products/house-design.md) | [View Product ↗](https://www.bjsconstruction.com.np/house-design/) |
 | 2026-12-30 | **2.5 Storey Residential House Design & Cost in Kathmandu** | Check live price on website | [Read Guide](./products/2-5-storey-house-design-nepal.md) | [View Product ↗](https://www.bjsconstruction.com.np/house-design/2-5-storey-house-design-nepal/) |
