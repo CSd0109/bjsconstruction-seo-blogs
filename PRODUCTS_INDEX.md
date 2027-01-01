@@ -1,9 +1,14 @@
-# BJS Construction — Complete SEO Product Guides Index (50 Products)
+# BJS Construction — Complete SEO Product Guides Index (55 Products)
 
 Official Store: **[https://www.bjsconstruction.com.np/](https://www.bjsconstruction.com.np/)** · Auto-updated daily (+5 fresh products/day at 8:00 AM Nepal Time).
 
 | Date | Product Name | Price in Nepal | SEO Guide | Official Link |
 |---|---|---|---|---|
+| 2027-01-01 | **Main-Road Semi-Commercial Shutter + Residential House Design** | Check live price on website | [Read Guide](./products/semi-commercial-shutter-house-design-nepal.md) | [View Product ↗](https://www.bjsconstruction.com.np/house-design/semi-commercial-shutter-house-design-nepal/) |
+| 2027-01-01 | **Internal Duplex Staircase & Double-Height Living Room Designs** | Check live price on website | [Read Guide](./products/duplex-interior-staircase-house-plan-nepal.md) | [View Product ↗](https://www.bjsconstruction.com.np/house-design/duplex-interior-staircase-house-plan-nepal/) |
+| 2027-01-01 | **Contemporary Box-Style 3D Exterior House Design in Nepal** | Check live price on website | [Read Guide](./products/modern-box-design-house-nepal.md) | [View Product ↗](https://www.bjsconstruction.com.np/house-design/modern-box-design-house-nepal/) |
+| 2027-01-01 | **Areas We Serve Across Kathmandu Valley & Major Cities in Nepal** | Check live price on website | [Read Guide](./products/locations.md) | [View Product ↗](https://www.bjsconstruction.com.np/locations/) |
+| 2027-01-01 | **6 Aana Luxury Bungalow Design with Garden & 2-Car Parking** | Check live price on website | [Read Guide](./products/6-aana-house-design-nepal.md) | [View Product ↗](https://www.bjsconstruction.com.np/house-design/6-aana-house-design-nepal/) |
 | 2026-12-31 | **5 Aana Modern Bungalow & Family Residence Design in Nepal** | Check live price on website | [Read Guide](./products/5-aana-house-design-nepal.md) | [View Product ↗](https://www.bjsconstruction.com.np/house-design/5-aana-house-design-nepal/) |
 | 2026-12-31 | **4 Aana Modern Pillar House Design & Vastu Layout in Nepal** | Check live price on website | [Read Guide](./products/4-aana-house-design-nepal.md) | [View Product ↗](https://www.bjsconstruction.com.np/house-design/4-aana-house-design-nepal/) |
 | 2026-12-31 | **3.5 Storey High-Yield Rental + Family Duplex Plan in Kathmandu** | Check live price on website | [Read Guide](./products/3-5-storey-rental-house-design-kathmandu.md) | [View Product ↗](https://www.bjsconstruction.com.np/house-design/3-5-storey-rental-house-design-kathmandu/) |

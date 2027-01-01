@@ -49,7 +49,12 @@
     "https://www.bjsconstruction.com.np/house-design/3-5-storey-rental-house-design-kathmandu/",
     "https://www.bjsconstruction.com.np/house-design/3-aana-house-design-nepal/",
     "https://www.bjsconstruction.com.np/house-design/4-aana-house-design-nepal/",
-    "https://www.bjsconstruction.com.np/house-design/5-aana-house-design-nepal/"
+    "https://www.bjsconstruction.com.np/house-design/5-aana-house-design-nepal/",
+    "https://www.bjsconstruction.com.np/house-design/6-aana-house-design-nepal/",
+    "https://www.bjsconstruction.com.np/house-design/duplex-interior-staircase-house-plan-nepal/",
+    "https://www.bjsconstruction.com.np/house-design/modern-box-design-house-nepal/",
+    "https://www.bjsconstruction.com.np/house-design/semi-commercial-shutter-house-design-nepal/",
+    "https://www.bjsconstruction.com.np/locations/"
   ],
   "history": [
     {
@@ -351,6 +356,36 @@
       "name": "5 Aana Modern Bungalow & Family Residence Design in Nepal",
       "file": "products/5-aana-house-design-nepal.md",
       "url": "https://www.bjsconstruction.com.np/house-design/5-aana-house-design-nepal/"
+    },
+    {
+      "date": "2027-01-01",
+      "name": "6 Aana Luxury Bungalow Design with Garden & 2-Car Parking",
+      "file": "products/6-aana-house-design-nepal.md",
+      "url": "https://www.bjsconstruction.com.np/house-design/6-aana-house-design-nepal/"
+    },
+    {
+      "date": "2027-01-01",
+      "name": "Internal Duplex Staircase & Double-Height Living Room Designs",
+      "file": "products/duplex-interior-staircase-house-plan-nepal.md",
+      "url": "https://www.bjsconstruction.com.np/house-design/duplex-interior-staircase-house-plan-nepal/"
+    },
+    {
+      "date": "2027-01-01",
+      "name": "Contemporary Box-Style 3D Exterior House Design in Nepal",
+      "file": "products/modern-box-design-house-nepal.md",
+      "url": "https://www.bjsconstruction.com.np/house-design/modern-box-design-house-nepal/"
+    },
+    {
+      "date": "2027-01-01",
+      "name": "Main-Road Semi-Commercial Shutter + Residential House Design",
+      "file": "products/semi-commercial-shutter-house-design-nepal.md",
+      "url": "https://www.bjsconstruction.com.np/house-design/semi-commercial-shutter-house-design-nepal/"
+    },
+    {
+      "date": "2027-01-01",
+      "name": "Areas We Serve Across Kathmandu Valley & Major Cities in Nepal",
+      "file": "products/locations.md",
+      "url": "https://www.bjsconstruction.com.np/locations/"
     }
   ]
 }

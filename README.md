@@ -6,10 +6,15 @@ Automated daily SEO content & product guide repository for **BJS Construction** 
 
 ---
 
-## Latest Product SEO Guides (50 live — [View Full Index](./PRODUCTS_INDEX.md))
+## Latest Product SEO Guides (55 live — [View Full Index](./PRODUCTS_INDEX.md))
 
 | Date | Product | Price in Nepal | Guide | Official Page |
 |---|---|---|---|---|
+| 2027-01-01 | **Main-Road Semi-Commercial Shutter + Residential House Design** | Check live price on website | [Read Guide](./products/semi-commercial-shutter-house-design-nepal.md) | [Order / View ↗](https://www.bjsconstruction.com.np/house-design/semi-commercial-shutter-house-design-nepal/) |
+| 2027-01-01 | **Internal Duplex Staircase & Double-Height Living Room Designs** | Check live price on website | [Read Guide](./products/duplex-interior-staircase-house-plan-nepal.md) | [Order / View ↗](https://www.bjsconstruction.com.np/house-design/duplex-interior-staircase-house-plan-nepal/) |
+| 2027-01-01 | **Contemporary Box-Style 3D Exterior House Design in Nepal** | Check live price on website | [Read Guide](./products/modern-box-design-house-nepal.md) | [Order / View ↗](https://www.bjsconstruction.com.np/house-design/modern-box-design-house-nepal/) |
+| 2027-01-01 | **Areas We Serve Across Kathmandu Valley & Major Cities in Nepal** | Check live price on website | [Read Guide](./products/locations.md) | [Order / View ↗](https://www.bjsconstruction.com.np/locations/) |
+| 2027-01-01 | **6 Aana Luxury Bungalow Design with Garden & 2-Car Parking** | Check live price on website | [Read Guide](./products/6-aana-house-design-nepal.md) | [Order / View ↗](https://www.bjsconstruction.com.np/house-design/6-aana-house-design-nepal/) |
 | 2026-12-31 | **5 Aana Modern Bungalow & Family Residence Design in Nepal** | Check live price on website | [Read Guide](./products/5-aana-house-design-nepal.md) | [Order / View ↗](https://www.bjsconstruction.com.np/house-design/5-aana-house-design-nepal/) |
 | 2026-12-31 | **4 Aana Modern Pillar House Design & Vastu Layout in Nepal** | Check live price on website | [Read Guide](./products/4-aana-house-design-nepal.md) | [Order / View ↗](https://www.bjsconstruction.com.np/house-design/4-aana-house-design-nepal/) |
 | 2026-12-31 | **3.5 Storey High-Yield Rental + Family Duplex Plan in Kathmandu** | Check live price on website | [Read Guide](./products/3-5-storey-rental-house-design-kathmandu.md) | [Order / View ↗](https://www.bjsconstruction.com.np/house-design/3-5-storey-rental-house-design-kathmandu/) |
@@ -25,18 +30,14 @@ Automated daily SEO content & product guide repository for **BJS Construction** 
 | 2026-12-29 | **Kathmandu मा घर निर्माण** | Check live price on website | [Read Guide](./products/house-construction-kathmandu.md) | [Order / View ↗](https://www.bjsconstruction.com.np/house-construction-kathmandu/) |
 | 2026-12-29 | **Bhaktapur मा घर निर्माण** | Check live price on website | [Read Guide](./products/house-construction-bhaktapur.md) | [Order / View ↗](https://www.bjsconstruction.com.np/house-construction-bhaktapur/) |
 | 2026-12-29 | **2026 Nepal Construction Cost Guides & Per Sq. Ft. Rate Cards** | Check live price on website | [Read Guide](./products/cost-guides.md) | [Order / View ↗](https://www.bjsconstruction.com.np/cost-guides/) |
-| 2026-12-28 | **वाटरप्रुफिङ को लागत नेपालमा** | Check live price on website | [Read Guide](./products/waterproofing-cost-nepal.md) | [Order / View ↗](https://www.bjsconstruction.com.np/blog/waterproofing-cost-nepal/) |
-| 2026-12-28 | **Single vs Double Glazed uPVC Window Profiles & Soundproofing Cost in Nepal** | Check live price on website | [Read Guide](./products/upvc-windows-price-per-sqft-in-nepal.md) | [Order / View ↗](https://www.bjsconstruction.com.np/blog/upvc-windows-price-per-sqft-in-nepal/) |
-| 2026-12-28 | **Nepal House Construction Cost Calculator** | Check live price on website | [Read Guide](./products/cost-calculator.md) | [Order / View ↗](https://www.bjsconstruction.com.np/cost-calculator/) |
-| 2026-12-28 | **Interactive Construction Cost, Naksa Permit & Land Area Calculators** | Check live price on website | [Read Guide](./products/calculators.md) | [Order / View ↗](https://www.bjsconstruction.com.np/calculators/) |
-| 2026-12-28 | **3mm/4mm Torch-On APP Membrane vs Liquid PU Waterproofing Cost in Nepal** | Check live price on website | [Read Guide](./products/waterproofing-membrane-sheet-price-nepal.md) | [Order / View ↗](https://www.bjsconstruction.com.np/blog/waterproofing-membrane-sheet-price-nepal/) |
 
 ---
 
-## Pillar Buying Guides & Blogs (11 live in `blogs/`)
+## Pillar Buying Guides & Blogs (12 live in `blogs/`)
 
 | Date | Guide Title | Primary Keyword | Read |
 |---|---|---|---|
+| 2027-01-01 | **Ebps Chandragiri: Online Naksa Pass Process, Documents & Fees (2026)** | `ebps chandragiri` | [Read Guide](./blogs/ebps-chandragiri.md) |
 | 2026-12-31 | **Ebps Kageshwori Manohara: Online Naksa Pass Process, Documents & Fees (2026)** | `ebps kageshwori manohara` | [Read Guide](./blogs/ebps-kageshwori-manohara.md) |
 | 2026-12-30 | **Kageshwori Ebps: Online Naksa Pass Process, Documents & Fees (2026)** | `kageshwori ebps` | [Read Guide](./blogs/kageshwori-ebps.md) |
 | 2026-12-29 | **1.5 Floor House Design In Nepal: Complete Guide, Benefits & Best Options in Nepal (2026)** | `1.5 floor house design in nepal` | [Read Guide](./blogs/1-5-floor-house-design-in-nepal.md) |
