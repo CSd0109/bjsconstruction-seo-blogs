@@ -6,10 +6,15 @@ Automated daily SEO content & product guide repository for **BJS Construction** 
 
 ---
 
-## Latest Product SEO Guides (55 live — [View Full Index](./PRODUCTS_INDEX.md))
+## Latest Product SEO Guides (60 live — [View Full Index](./PRODUCTS_INDEX.md))
 
 | Date | Product | Price in Nepal | Guide | Official Page |
 |---|---|---|---|---|
+| 2027-01-02 | **नक्सा पास: प्रक्रिया, कागजात र शुल्क** | NPR 25 | [Read Guide](./products/naksa-pass.md) | [Order / View ↗](https://www.bjsconstruction.com.np/naksa-pass/) |
+| 2027-01-02 | **Step-by-Step Electronic Building Permit System (eBPS) Guide** | Check live price on website | [Read Guide](./products/ebps-online-registration-nepal.md) | [Order / View ↗](https://www.bjsconstruction.com.np/naksa-pass/ebps-online-registration-nepal/) |
+| 2027-01-02 | **Naksa Pass शुल्क क्याल्कुलेटर** | Check live price on website | [Read Guide](./products/naksa-fee-calculator.md) | [Order / View ↗](https://www.bjsconstruction.com.np/naksa-fee-calculator/) |
+| 2027-01-02 | **How to Obtain Nirman Sampanna Certificate from Municipality** | Check live price on website | [Read Guide](./products/nirman-sampanna-certificate-process.md) | [Order / View ↗](https://www.bjsconstruction.com.np/naksa-pass/nirman-sampanna-certificate-process/) |
+| 2027-01-02 | **As-Built Drawing & Municipal Building Regularization Service** | Check live price on website | [Read Guide](./products/regularization-abhilekhikaran-kathmandu.md) | [Order / View ↗](https://www.bjsconstruction.com.np/naksa-pass/regularization-abhilekhikaran-kathmandu/) |
 | 2027-01-01 | **Main-Road Semi-Commercial Shutter + Residential House Design** | Check live price on website | [Read Guide](./products/semi-commercial-shutter-house-design-nepal.md) | [Order / View ↗](https://www.bjsconstruction.com.np/house-design/semi-commercial-shutter-house-design-nepal/) |
 | 2027-01-01 | **Internal Duplex Staircase & Double-Height Living Room Designs** | Check live price on website | [Read Guide](./products/duplex-interior-staircase-house-plan-nepal.md) | [Order / View ↗](https://www.bjsconstruction.com.np/house-design/duplex-interior-staircase-house-plan-nepal/) |
 | 2027-01-01 | **Contemporary Box-Style 3D Exterior House Design in Nepal** | Check live price on website | [Read Guide](./products/modern-box-design-house-nepal.md) | [Order / View ↗](https://www.bjsconstruction.com.np/house-design/modern-box-design-house-nepal/) |
@@ -25,18 +30,14 @@ Automated daily SEO content & product guide repository for **BJS Construction** 
 | 2026-12-30 | **2.5 Storey Residential House Design & Cost in Kathmandu** | Check live price on website | [Read Guide](./products/2-5-storey-house-design-nepal.md) | [Order / View ↗](https://www.bjsconstruction.com.np/house-design/2-5-storey-house-design-nepal/) |
 | 2026-12-30 | **2.5 Aana House Design & Space-Smart Floor Plan in Nepal** | Check live price on website | [Read Guide](./products/2-5-aana-house-design-nepal.md) | [Order / View ↗](https://www.bjsconstruction.com.np/house-design/2-5-aana-house-design-nepal/) |
 | 2026-12-30 | **1.5 Storey Compact Family House Design in Nepal** | Check live price on website | [Read Guide](./products/1-5-storey-house-design-nepal.md) | [Order / View ↗](https://www.bjsconstruction.com.np/house-design/1-5-storey-house-design-nepal/) |
-| 2026-12-29 | **Local Budhanilkantha Home Builders Serving Bhangal & Chunikhel** | Check live price on website | [Read Guide](./products/house-construction-bhangal.md) | [Order / View ↗](https://www.bjsconstruction.com.np/house-construction-bhangal/) |
-| 2026-12-29 | **Lalitpur मा घर निर्माण** | Check live price on website | [Read Guide](./products/house-construction-lalitpur.md) | [Order / View ↗](https://www.bjsconstruction.com.np/house-construction-lalitpur/) |
-| 2026-12-29 | **Kathmandu मा घर निर्माण** | Check live price on website | [Read Guide](./products/house-construction-kathmandu.md) | [Order / View ↗](https://www.bjsconstruction.com.np/house-construction-kathmandu/) |
-| 2026-12-29 | **Bhaktapur मा घर निर्माण** | Check live price on website | [Read Guide](./products/house-construction-bhaktapur.md) | [Order / View ↗](https://www.bjsconstruction.com.np/house-construction-bhaktapur/) |
-| 2026-12-29 | **2026 Nepal Construction Cost Guides & Per Sq. Ft. Rate Cards** | Check live price on website | [Read Guide](./products/cost-guides.md) | [Order / View ↗](https://www.bjsconstruction.com.np/cost-guides/) |
 
 ---
 
-## Pillar Buying Guides & Blogs (12 live in `blogs/`)
+## Pillar Buying Guides & Blogs (13 live in `blogs/`)
 
 | Date | Guide Title | Primary Keyword | Read |
 |---|---|---|---|
+| 2027-01-02 | **Ebps Suryabinayak: Online Naksa Pass Process, Documents & Fees (2026)** | `ebps suryabinayak` | [Read Guide](./blogs/ebps-suryabinayak.md) |
 | 2027-01-01 | **Ebps Chandragiri: Online Naksa Pass Process, Documents & Fees (2026)** | `ebps chandragiri` | [Read Guide](./blogs/ebps-chandragiri.md) |
 | 2026-12-31 | **Ebps Kageshwori Manohara: Online Naksa Pass Process, Documents & Fees (2026)** | `ebps kageshwori manohara` | [Read Guide](./blogs/ebps-kageshwori-manohara.md) |
 | 2026-12-30 | **Kageshwori Ebps: Online Naksa Pass Process, Documents & Fees (2026)** | `kageshwori ebps` | [Read Guide](./blogs/kageshwori-ebps.md) |

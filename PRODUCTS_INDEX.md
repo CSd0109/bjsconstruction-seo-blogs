@@ -1,9 +1,14 @@
-# BJS Construction — Complete SEO Product Guides Index (55 Products)
+# BJS Construction — Complete SEO Product Guides Index (60 Products)
 
 Official Store: **[https://www.bjsconstruction.com.np/](https://www.bjsconstruction.com.np/)** · Auto-updated daily (+5 fresh products/day at 8:00 AM Nepal Time).
 
 | Date | Product Name | Price in Nepal | SEO Guide | Official Link |
 |---|---|---|---|---|
+| 2027-01-02 | **नक्सा पास: प्रक्रिया, कागजात र शुल्क** | NPR 25 | [Read Guide](./products/naksa-pass.md) | [View Product ↗](https://www.bjsconstruction.com.np/naksa-pass/) |
+| 2027-01-02 | **Step-by-Step Electronic Building Permit System (eBPS) Guide** | Check live price on website | [Read Guide](./products/ebps-online-registration-nepal.md) | [View Product ↗](https://www.bjsconstruction.com.np/naksa-pass/ebps-online-registration-nepal/) |
+| 2027-01-02 | **Naksa Pass शुल्क क्याल्कुलेटर** | Check live price on website | [Read Guide](./products/naksa-fee-calculator.md) | [View Product ↗](https://www.bjsconstruction.com.np/naksa-fee-calculator/) |
+| 2027-01-02 | **How to Obtain Nirman Sampanna Certificate from Municipality** | Check live price on website | [Read Guide](./products/nirman-sampanna-certificate-process.md) | [View Product ↗](https://www.bjsconstruction.com.np/naksa-pass/nirman-sampanna-certificate-process/) |
+| 2027-01-02 | **As-Built Drawing & Municipal Building Regularization Service** | Check live price on website | [Read Guide](./products/regularization-abhilekhikaran-kathmandu.md) | [View Product ↗](https://www.bjsconstruction.com.np/naksa-pass/regularization-abhilekhikaran-kathmandu/) |
 | 2027-01-01 | **Main-Road Semi-Commercial Shutter + Residential House Design** | Check live price on website | [Read Guide](./products/semi-commercial-shutter-house-design-nepal.md) | [View Product ↗](https://www.bjsconstruction.com.np/house-design/semi-commercial-shutter-house-design-nepal/) |
 | 2027-01-01 | **Internal Duplex Staircase & Double-Height Living Room Designs** | Check live price on website | [Read Guide](./products/duplex-interior-staircase-house-plan-nepal.md) | [View Product ↗](https://www.bjsconstruction.com.np/house-design/duplex-interior-staircase-house-plan-nepal/) |
 | 2027-01-01 | **Contemporary Box-Style 3D Exterior House Design in Nepal** | Check live price on website | [Read Guide](./products/modern-box-design-house-nepal.md) | [View Product ↗](https://www.bjsconstruction.com.np/house-design/modern-box-design-house-nepal/) |

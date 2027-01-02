@@ -54,7 +54,12 @@
     "https://www.bjsconstruction.com.np/house-design/duplex-interior-staircase-house-plan-nepal/",
     "https://www.bjsconstruction.com.np/house-design/modern-box-design-house-nepal/",
     "https://www.bjsconstruction.com.np/house-design/semi-commercial-shutter-house-design-nepal/",
-    "https://www.bjsconstruction.com.np/locations/"
+    "https://www.bjsconstruction.com.np/locations/",
+    "https://www.bjsconstruction.com.np/naksa-fee-calculator/",
+    "https://www.bjsconstruction.com.np/naksa-pass/",
+    "https://www.bjsconstruction.com.np/naksa-pass/ebps-online-registration-nepal/",
+    "https://www.bjsconstruction.com.np/naksa-pass/nirman-sampanna-certificate-process/",
+    "https://www.bjsconstruction.com.np/naksa-pass/regularization-abhilekhikaran-kathmandu/"
   ],
   "history": [
     {
@@ -386,6 +391,36 @@
       "name": "Areas We Serve Across Kathmandu Valley & Major Cities in Nepal",
       "file": "products/locations.md",
       "url": "https://www.bjsconstruction.com.np/locations/"
+    },
+    {
+      "date": "2027-01-02",
+      "name": "Naksa Pass शुल्क क्याल्कुलेटर",
+      "file": "products/naksa-fee-calculator.md",
+      "url": "https://www.bjsconstruction.com.np/naksa-fee-calculator/"
+    },
+    {
+      "date": "2027-01-02",
+      "name": "नक्सा पास: प्रक्रिया, कागजात र शुल्क",
+      "file": "products/naksa-pass.md",
+      "url": "https://www.bjsconstruction.com.np/naksa-pass/"
+    },
+    {
+      "date": "2027-01-02",
+      "name": "Step-by-Step Electronic Building Permit System (eBPS) Guide",
+      "file": "products/ebps-online-registration-nepal.md",
+      "url": "https://www.bjsconstruction.com.np/naksa-pass/ebps-online-registration-nepal/"
+    },
+    {
+      "date": "2027-01-02",
+      "name": "How to Obtain Nirman Sampanna Certificate from Municipality",
+      "file": "products/nirman-sampanna-certificate-process.md",
+      "url": "https://www.bjsconstruction.com.np/naksa-pass/nirman-sampanna-certificate-process/"
+    },
+    {
+      "date": "2027-01-02",
+      "name": "As-Built Drawing & Municipal Building Regularization Service",
+      "file": "products/regularization-abhilekhikaran-kathmandu.md",
+      "url": "https://www.bjsconstruction.com.np/naksa-pass/regularization-abhilekhikaran-kathmandu/"
     }
   ]
 }
